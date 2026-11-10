@@ -2,7 +2,7 @@
 ---
 
 <p>
-  <img align="right" src="https://github-readme-stats.vercel.app/api?username=aviralb1311&show_icons=true&theme=dark&hide_border=true" width="390" alt="GitHub stats" />
+  <img align="right" src="https://github-stats-extended.vercel.app/api?username=aviralb1311&show_icons=true&theme=dark&icon_color=FFFFFF" width="390" alt="GitHub stats" />
   <b>[aviralb1311@github]:~$ cat about.txt</b><br><br>
   <em>
     `CSE undergraduate at PSIT Kanpur`<br><br>
@@ -66,16 +66,6 @@
 - **[Subscription Management System](https://github.com/aviralb1311/Subscription-Management-System)** — Subscription lifecycle, invoicing, payments and analytics.
 - **[AI Job Agent](https://github.com/aviralb1311/ai-job-agent)** — AI-assisted job discovery and application workflow.
 - **[Expense Tracker](https://github.com/aviralb1311/expense-tracker)** — Expense management backend built with Node.js, Prisma and PostgreSQL.
-
----
-
-<b>[aviralb1311@github]:~$ ./problem-solving.sh</b>
-
-- **1,300+** DSA problems solved
-- **1,000+** problems on LeetCode
-- Practicing: Data Structures, Algorithms, Problem Solving
-
-[LeetCode Profile](https://leetcode.com/u/aviralb1311/) · [GitHub Repositories](https://github.com/aviralb1311?tab=repositories)
 
 ---
 
