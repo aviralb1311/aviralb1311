@@ -1,207 +1,89 @@
-# Aviral Bajpai
+### ~$ whoami
+---
 
-### `Backend Developer` · `Problem Solver` · `CSE Undergraduate`
+<p>
+  <img align="right" src="https://github-readme-stats.vercel.app/api?username=aviralb1311&show_icons=true&theme=dark&hide_border=true" width="390" alt="GitHub stats" />
+  <b>[aviralb1311@github]:~$ cat about.txt</b><br><br>
+  <em>
+    `CSE undergraduate at PSIT Kanpur`<br><br>
+    `Backend developer & problem solver`<br>
+    `Building APIs, databases & practical applications`<br><br>
+    `1,300+ DSA problems solved`
+  </em>
+</p>
 
-![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+reliable+backend+systems;Designing+APIs+and+data+models;Solving+problems+with+DSA;Exploring+AI-powered+applications)
+<br clear="right" />
 
-```bash
-$ whoami
-Aviral Bajpai
+---
 
-$ focus
-Backend engineering | Data structures & algorithms | Practical AI
+<b>[aviralb1311@github]:~$ cat skills.sh</b>
 
-$ currently
-Learning, building, testing, and improving.
-```
+**› Languages**
 
-[![GitHub](https://img.shields.io/badge/GitHub-aviralb1311-181717?style=flat-square&logo=github)](https://github.com/aviralb1311)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/aviralb1311/)
+<p>
+  <img src="https://img.shields.io/badge/C-000000?style=flat&logo=c&logoColor=FFFFFF" alt="C" />
+  <img src="https://img.shields.io/badge/C++-000000?style=flat&logo=cplusplus&logoColor=FFFFFF" alt="C++" />
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=FFFFFF" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-000000?style=flat&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-000000?style=flat&logo=python&logoColor=FFFFFF" alt="Python" />
+</p>
 
-------------------------------------------------------------------------
+**› Backend & Databases**
 
-## `$ cat about-me.txt`
+<p>
+  <img src="https://img.shields.io/badge/Node.js-000000?style=flat&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=FFFFFF" alt="Express.js" />
+  <img src="https://img.shields.io/badge/FastAPI-000000?style=flat&logo=fastapi&logoColor=FFFFFF" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=flat&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Prisma-000000?style=flat&logo=prisma&logoColor=FFFFFF" alt="Prisma" />
+  <img src="https://img.shields.io/badge/SQLite-000000?style=flat&logo=sqlite&logoColor=FFFFFF" alt="SQLite" />
+</p>
 
-I'm a **Computer Science and Engineering undergraduate at PSIT Kanpur**,
-interested in building useful software and understanding the engineering
-decisions behind it.
+**› Frontend & Tools**
 
-My primary focus is **backend development**: designing REST APIs,
-working with relational databases, implementing authentication and
-authorization, and structuring applications that are maintainable as
-they grow. I also enjoy algorithmic problem solving and exploring how
-AI/ML can solve practical problems.
+<p>
+  <img src="https://img.shields.io/badge/React-000000?style=flat&logo=react&logoColor=FFFFFF" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=flat&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Docker-000000?style=flat&logo=docker&logoColor=FFFFFF" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-000000?style=flat&logo=git&logoColor=FFFFFF" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-000000?style=flat&logo=linux&logoColor=FFFFFF" alt="Linux" />
+</p>
 
--   Building backend services and full-stack applications.
--   Working with **Node.js, Express.js, Python, FastAPI, and
-    PostgreSQL**.
--   Interested in database design, system architecture, and distributed
-    systems.
--   Exploring computer vision and AI-assisted software workflows.
--   Solved **1,300+ DSA problems**, including **1,000+ on LeetCode**.
+**› AI & Computer Vision**
 
-## `$ ls tech-stack/`
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-000000?style=flat&logo=pytorch&logoColor=FFFFFF" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/OpenCV-000000?style=flat&logo=opencv&logoColor=FFFFFF" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/YOLO-000000?style=flat&logoColor=FFFFFF" alt="YOLO" />
+</p>
 
-**Languages**
+---
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+<b>[aviralb1311@github]:~$ ls projects/</b>
 
-**Backend & APIs**
+- **[NetCam](https://github.com/aviralb1311/NetCam)** — Distributed camera intelligence for object tracking and vehicle journey reconstruction.
+- **[ANPR Car](https://github.com/aviralb1311/anpr-car)** — License plate detection model for automatic number plate recognition.
+- **[Subscription Management System](https://github.com/aviralb1311/Subscription-Management-System)** — Subscription lifecycle, invoicing, payments and analytics.
+- **[AI Job Agent](https://github.com/aviralb1311/ai-job-agent)** — AI-assisted job discovery and application workflow.
+- **[Expense Tracker](https://github.com/aviralb1311/expense-tracker)** — Expense management backend built with Node.js, Prisma and PostgreSQL.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![REST
-API](https://img.shields.io/badge/REST-API-4169E1?style=flat-square)
+---
 
-**Databases & ORM**
+<b>[aviralb1311@github]:~$ ./problem-solving.sh</b>
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
+- **1,300+** DSA problems solved
+- **1,000+** problems on LeetCode
+- Practicing: Data Structures, Algorithms, Problem Solving
 
-**Frontend**
+[LeetCode Profile](https://leetcode.com/u/aviralb1311/) · [GitHub Repositories](https://github.com/aviralb1311?tab=repositories)
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind
-CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+---
 
-**AI / Computer Vision**
+<b>[aviralb1311@github]:~$ connect</b>
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338E?style=flat-square&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![VS
-Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-## `$ ./projects --featured`
-
-### 01. NetCam --- Distributed Camera Intelligence
-
-A camera-network intelligence platform designed to connect camera feeds
-and help trace an object's movement across multiple locations.
-
--   Object detection with **YOLOv8** and multi-object tracking with
-    **DeepSORT**.
--   ANPR integration for extracting and matching vehicle license plates.
--   Detection-event processing to organize observations into a
-    chronological trajectory.
--   Backend APIs and map-based visualization of camera observations.
-
-**Stack:** Python · FastAPI · React · YOLOv8 · DeepSORT · OpenCV
-
-Repository: [NetCam](https://github.com/AvtaarKumarSingh/Netcam) ·
-[Trained ANPR model](https://github.com/aviralb1311/anpr-car)
-
-### 02. Subscription Management System
-
-A subscription and billing platform built around the business lifecycle,
-from product and pricing configuration to invoicing and payment
-reconciliation.
-
--   Authentication and role-based access control.
--   Product catalog, pricing versions, and customer quotations.
--   Subscription lifecycle and invoice management.
--   Payment allocation, reconciliation, and credit-note workflows.
--   Dashboard metrics including MRR, ARR, and churn.
-
-**Stack:** React · TypeScript · FastAPI · PostgreSQL · SQLAlchemy ·
-Alembic
-
-Repository: [Subscription Management
-System](https://github.com/aviralb1311/Subscription-Management-System)
-
-### 03. Local Career Assistant
-
-A privacy-conscious desktop application concept for discovering job
-opportunities and organizing career workflows, with local persistence.
-
--   Desktop architecture using Electron and React.
--   SQLite-based local data persistence.
--   Secure credential storage and a controlled preload API.
--   AI-assisted workflows designed around user control of applications
-    and data.
-
-**Stack:** Electron · React · TypeScript · Vite · SQLite
-
-Repository: [Local Career
-Assistant](https://github.com/aviralb1311/local-career-assistant)
-
-### 04. Expense Tracker Backend
-
-A backend project for managing expense records through API endpoints and
-relational data models.
-
--   REST API development with Node.js and Express.
--   PostgreSQL data storage and Prisma ORM.
--   Schema design and database migration workflow.
-
-**Stack:** Node.js · Express.js · Prisma · PostgreSQL
-
-Repository: [Expense
-Tracker](https://github.com/aviralb1311/expense-tracker)
-
-## `$ ./problem-solving --stats`
-
-I use data structures and algorithms to strengthen my fundamentals and improve the way I reason about software problems.
-
-| Milestone | Progress |
-|:--|--:|
-| DSA problems solved | **1,300+** |
-| LeetCode problems solved | **1,000+** |
-| Current practice | Striver A2Z DSA Sheet |
-
-Core topics I practice include arrays, strings, binary search, recursion, backtracking, trees, graphs, greedy algorithms, and dynamic programming.
-
-**LeetCode:** [Open my profile — @avrbi](https://leetcode.com/u/aviralb1311/)
-
-## `$ git status --short`
-
-I'm currently focused on:
-
--   Improving backend engineering fundamentals and API design.
--   Deepening my understanding of PostgreSQL, transactions, and database
-    internals.
--   Learning system design and distributed architecture.
--   Building and refining practical software projects.
--   Continuing consistent DSA practice.
-
-## `$ gh stats`
-
-The live GitHub stats-card providers are currently returning broken images in the profile preview, so I've removed those broken cards. The contribution-streak card below is the one that was loading correctly.
-
-![GitHub contribution streak](https://streak-stats.demolab.com?user=aviralb1311&theme=github-dark-blue&hide_border=true)
-
-- [View my GitHub contributions](https://github.com/aviralb1311?tab=overview)
-- [Explore my repositories](https://github.com/aviralb1311?tab=repositories)
-
-## `$ connect --with aviral`
-
-I'm open to learning from other developers, collaborating on meaningful
-projects, and connecting with people working on backend systems and
-practical AI applications.
-
--   **GitHub:** [@aviralb1311](https://github.com/aviralb1311)
--   **LeetCode:** [Problem-solving profile](https://leetcode.com/u/aviralb1311/)
-
-------------------------------------------------------------------------
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat&logo=github&logoColor=FFFFFF)](https://github.com/aviralb1311)
+[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=flat&logo=leetcode&logoColor=FFFFFF)](https://leetcode.com/u/aviralb1311/)
 
 ```text
-"First understand the problem. Then design the solution. Then build it well."
+"Understand the fundamentals. Build with purpose. Keep improving."
 ```
-
-**Thanks for visiting. Have a great day!**
